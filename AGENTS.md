@@ -1,5 +1,7 @@
 # Repository agent guidance
 
+> **Quantara 2.0 planning** · [Advisory specification and agent start guide](specs/002-advisory/README.md) · [Tracker #582](https://github.com/Hamrez95/Quantara/issues/582). For Q2 tasks this target supersedes legacy automation milestones. Existing builds may still support live execution. Use `dev` and retain all quality gates.
+
 ## Product contract
 
 - Product: Quantara
